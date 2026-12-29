@@ -1,0 +1,32 @@
+[
+  {
+    "name": "AWS to Databricks Modernization",
+    "technologies": ["AWS S3", "Lambda", "Databricks", "Unity Catalog"],
+    "summary": "Modernization of a legacy data platform using Databricks, with data landing in cloud storage and ingestion into governed Lakehouse tables."
+  },
+  {
+    "name": "Large-Scale XML Ingestion",
+    "technologies": ["Databricks", "Auto Loader", "S3", "XML"],
+    "summary": "Ingestion patterns for high-volume XML files arriving continuously in cloud object storage."
+  },
+  {
+    "name": "Metadata-Driven Ingestion Framework",
+    "technologies": ["Azure Data Factory", "Databricks", "YAML", "Python"],
+    "summary": "Reusable configuration-driven ingestion framework supporting CSV, ZIP, fixed-width files and multiple source systems."
+  },
+  {
+    "name": "Kafka and Avro Integration",
+    "technologies": ["Kafka", "Avro", "Schema Registry", "Databricks"],
+    "summary": "Streaming integration involving Kafka streams, Avro payload decoding and Schema Registry."
+  },
+  {
+    "name": "Enterprise Lakehouse Architecture",
+    "technologies": ["Bronze", "Silver", "Gold", "Delta Lake"],
+    "summary": "Medallion architecture for ingesting, transforming and serving data for analytics."
+  },
+  {
+    "name": "Informatica to Databricks Migration",
+    "technologies": ["PowerCenter", "Databricks", "AWS", "ETL"],
+    "summary": "Migration planning for Informatica PowerCenter workflows and mappings to Databricks on AWS."
+  }
+]

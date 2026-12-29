@@ -1,0 +1,20 @@
+{
+  "candidate": {
+    "title": "Data Architect / Lead Data Engineer",
+    "experience": "11+ years",
+    "domain_experience": "7+ years in Property & Casualty insurance",
+    "location": "Delhi NCR, India",
+    "summary": "Data Architect and Lead Data Engineer with experience in enterprise data engineering, cloud data platforms, Databricks, Azure, AWS, Snowflake, streaming and business intelligence.",
+    "skills": ["Databricks", "PySpark", "Python", "SQL", "Azure Data Factory", "Azure Synapse Analytics", "AWS", "Snowflake", "Kafka", "Avro", "Power BI", "Delta Lake", "Unity Catalog"],
+    "certifications": [
+      "Databricks Certified Generative AI Developer",
+      "Databricks Certified Data Engineer Associate",
+      "Microsoft Certified: Azure Data Engineer Associate",
+      "Microsoft Certified: Fabric Data Engineer Associate"
+    ],
+    "experience": [
+      {"company": "NTT", "role": "Data Architect / Lead Data Engineer", "period": "Current"},
+      {"company": "Fractal Analytics", "role": "Data Architect / Lead Data Engineer", "period": "Previous"}
+    ]
+  }
+}
